@@ -1,4 +1,4 @@
-# Suggested use cases for <insert name here>
+# Suggested use cases for "insert name here"
 
 ## Account management
 
@@ -12,7 +12,7 @@
 * Friends
    * add, remove..
    * move in groups
-   * find and suggest friends who are using <insert name here> from google, facebook etc. 
+   * find and suggest common friends from google, facebook etc. 
 * Groups - work, school, etc..
 
 ## Lunch management
